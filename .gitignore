@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+*.db
+.env
+
+# Dataset (large, keep in .gitignore or use Git LFS)
+Bangladeshi-Taka-Homemade-8058-4/
+
+# Training runs
+runs/
+
+# Test output images
+test_images/*_result.jpg
+
+# Docker
+.dockerignore
