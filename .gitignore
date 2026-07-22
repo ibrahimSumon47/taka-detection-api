@@ -18,7 +18,8 @@ Bangladeshi-Taka-Homemade-8058-4/
 runs/
 
 # Test output images
-test_images/*_result.jpg
+test_images/*_result.*
+
 
 # Docker
 .dockerignore
