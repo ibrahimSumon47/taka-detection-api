@@ -23,3 +23,7 @@ test_images/*_result.*
 
 # Docker
 .dockerignore
+
+# Assignment PDF (not part of the code)
+*.pdf
+
